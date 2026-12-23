@@ -1,4 +1,4 @@
-# Divyansh Tripathi — Data Analyst Portfolio
+
 # Divyansh Tripathi — Data Analyst Portfolio
 
 A responsive personal portfolio showcasing my skills, projects, education, and professional experience in data analytics.
