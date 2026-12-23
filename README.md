@@ -8,7 +8,7 @@ A responsive personal portfolio showcasing my skills, projects, education, and p
 - CSS
 - JavaScript
 
-## Website Sections
+## Portfolio Sections
 - About Me
 - Skills
 - Projects
@@ -25,8 +25,8 @@ A responsive personal portfolio showcasing my skills, projects, education, and p
 Download or clone this repository and open `index.html` in your browser.
 
 ## Deployment
-This portfolio is deployed using Netlify and connected to this GitHub repository.
+This portfolio will be deployed using Netlify and connected to this GitHub repository.
 
-GitHub: https://github.com/Divyansh-sketch
-
-LinkedIn: https://www.linkedin.com/in/divyansh-tripathi-796808267
+## Profiles
+- GitHub: https://github.com/Divyansh-sketch
+- LinkedIn: https://www.linkedin.com/in/divyansh-tripathi-796808267
