@@ -4,11 +4,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Divyansh Tripathi, aspiring Data Analyst. Explore projects in Excel, Python and AI-powered analytics.">
+
+  <meta name="description" content="Divyansh Tripathi — Aspiring Data Analyst. Explore projects in Excel, Python, SQL, Power BI and AI-powered analytics.">
+
+  <meta name="theme-color" content="#0d0a12">
+
   <title>Divyansh Tripathi | Data Analyst Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
@@ -16,19 +21,31 @@
 
 <body>
 
+  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">DT<span>.</span></a>
 
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <a class="brand" href="#home" aria-label="Divyansh Tripathi home">
+        DT<span>.</span>
+      </a>
 
-      <div class="nav-links">
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        ☰
+      </button>
+
+      <div class="nav-links" id="main-navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
         <a href="#contact">Contact</a>
-        <a class="nav-cta" href="#contact">Contact me ↗</a>
+        <a class="nav-cta" href="#contact">Let's connect ↗</a>
       </div>
+
     </nav>
   </header>
 
@@ -38,53 +55,73 @@
     <section class="hero container" id="home">
 
       <div class="hero-copy">
+
         <p class="eyebrow">
           <span class="status-dot"></span>
-          OPEN TO ENTRY-LEVEL DATA ANALYTICS OPPORTUNITIES
+          ASPIRING DATA ANALYST
         </p>
 
         <h1>
-          Turning data into<br>
-          <span class="accent">clear decisions.</span>
+          Turning data into
+          <span class="accent">meaningful insights.</span>
         </h1>
 
         <p class="hero-lead">
-          Hi, I'm <strong>Divyansh Tripathi</strong> — an aspiring Data Analyst building practical skills in Excel, SQL and Python to solve business problems with data.
+          Hi, I'm <strong>Divyansh Tripathi</strong> — a BCA graduate
+          building my career in Data Analytics through practical
+          projects, continuous learning and hands-on experimentation
+          with data and AI.
         </p>
 
         <div class="hero-actions">
+
           <a class="button button-primary" href="#projects">
-            Explore my work <span>↗</span>
+            Explore my projects <span>↗</span>
           </a>
+
           <a class="button button-secondary" href="#contact">
             Get in touch
           </a>
+
         </div>
 
         <div class="quick-facts">
+
           <div>
             <strong>Excel</strong>
             <span>Dashboards & reporting</span>
           </div>
+
           <div>
             <strong>Python</strong>
-            <span>Data cleaning & analysis</span>
+            <span>Cleaning & EDA</span>
           </div>
+
           <div>
             <strong>SQL</strong>
-            <span>Database querying</span>
+            <span>MySQL & querying</span>
           </div>
+
+          <div>
+            <strong>Power BI</strong>
+            <span>Currently learning</span>
+          </div>
+
         </div>
+
       </div>
 
-      <div class="hero-visual" aria-label="Decorative data visualization">
+      <!-- DECORATIVE DATA VISUAL -->
+      <div class="hero-visual" aria-label="Decorative analytics visualization">
+
         <div class="visual-top">
-          <span>ANALYTICS / 001</span>
+          <span>DATA / ANALYTICS / 001</span>
           <span>✳</span>
         </div>
 
         <div class="visual-title">
-          Make data<br>make sense.
+          Make data<br>
+          make sense.
         </div>
 
         <div class="chart-bars">
@@ -99,14 +136,16 @@
         </div>
 
         <div class="visual-bottom">
-          <span>INSIGHT</span>
-          <span>→ ACTION</span>
+          <span>DATA</span>
+          <span>→ INSIGHT → ACTION</span>
         </div>
 
         <div class="visual-orbit"></div>
+
       </div>
 
     </section>
+
 
     <!-- ABOUT SECTION -->
     <section class="section section-soft" id="about">
@@ -114,92 +153,181 @@
       <div class="container two-col">
 
         <div>
+
           <p class="eyebrow">01 / ABOUT ME</p>
+
           <h2>
-            Curious about the<br>
+            Curious about the
             <span class="accent">story behind data.</span>
           </h2>
+
         </div>
 
         <div class="about-copy">
+
           <p>
-            I'm a BCA graduate from IGNOU transitioning into Data Analytics. My learning journey combines hands-on practice with business-focused projects, from building Excel dashboards to exploring datasets with Python.
+            I'm a Bachelor of Computer Applications graduate
+            from IGNOU, currently transitioning into Data Analytics.
+            My journey is focused on developing practical skills
+            and applying them to real-world datasets and business
+            questions.
           </p>
 
           <p>
-            I enjoy breaking down questions, checking data quality and communicating findings in a clear, useful way. I'm currently strengthening my analytical toolkit and building projects that demonstrate how I approach real-world problems.
+            I've worked on an interactive Excel Sales Dashboard
+            and a Python-based Real Estate Data Cleaning and
+            Exploratory Data Analysis project. These projects
+            have helped me understand data quality, reporting,
+            exploration and the importance of communicating
+            useful findings.
+          </p>
+
+          <p>
+            I'm also expanding my knowledge of SQL, Power BI
+            and AI-assisted analytics through structured learning
+            and hands-on practice.
           </p>
 
           <div class="about-note">
-            <span>FOCUS</span>
-            <strong>Practical analysis · Clear reporting · Continuous learning</strong>
+
+            <span>MY APPROACH</span>
+
+            <strong>
+              Understand the data · Find patterns · Communicate insights
+            </strong>
+
           </div>
+
         </div>
 
       </div>
+
     </section>
+
 
     <!-- SKILLS SECTION -->
     <section class="section container" id="skills">
 
-      <p class="eyebrow">02 / TOOLKIT</p>
-      <h2>Skills & tools</h2>
+      <p class="eyebrow">02 / MY TOOLKIT</p>
+
+      <h2>
+        Skills & <span class="accent">technologies.</span>
+      </h2>
 
       <p class="section-intro">
-        A growing toolkit for working with, understanding and communicating data.
+        The tools and technologies I'm learning and using
+        to explore data, build reports and develop analytical
+        solutions.
       </p>
 
       <div class="skills-grid">
 
         <article class="skill-card">
+
           <div class="skill-icon">▦</div>
+
           <h3>Microsoft Excel</h3>
-          <p>PivotTables, PivotCharts, slicers, formulas and interactive dashboards.</p>
-          <span class="skill-tag">Reporting & visualization</span>
+
+          <p>
+            PivotTables, PivotCharts, slicers, formulas,
+            data analysis and interactive dashboards.
+          </p>
+
+          <span class="skill-tag">Dashboard & reporting</span>
+
         </article>
 
+
         <article class="skill-card">
+
           <div class="skill-icon">Py</div>
+
           <h3>Python</h3>
-          <p>Pandas-based data cleaning, exploratory analysis and statistical summaries.</p>
+
+          <p>
+            Pandas, data inspection, data cleaning,
+            duplicate handling and exploratory analysis.
+          </p>
+
           <span class="skill-tag">Data analysis</span>
+
         </article>
 
+
         <article class="skill-card">
+
           <div class="skill-icon">⌘</div>
+
           <h3>SQL / MySQL</h3>
-          <p>Learning relational querying, joins, aggregation and analytical queries.</p>
+
+          <p>
+            Relational databases, querying, filtering,
+            joins, aggregation and analytical queries.
+          </p>
+
           <span class="skill-tag">Database querying</span>
+
         </article>
 
+
         <article class="skill-card">
+
           <div class="skill-icon">◫</div>
+
           <h3>Power BI</h3>
-          <p>Developing visualization and business intelligence skills.</p>
+
+          <p>
+            Developing skills in business intelligence,
+            data visualization and interactive reporting.
+          </p>
+
           <span class="skill-tag">Currently learning</span>
+
         </article>
 
+
         <article class="skill-card">
+
           <div class="skill-icon">⌥</div>
+
           <h3>Git & GitHub</h3>
-          <p>Version control and documenting projects for a public portfolio.</p>
-          <span class="skill-tag">Project workflow</span>
+
+          <p>
+            Version control, project documentation,
+            repository management and portfolio development.
+          </p>
+
+          <span class="skill-tag">Development workflow</span>
+
         </article>
 
+
         <article class="skill-card">
+
           <div class="skill-icon">✳</div>
-          <h3>AI-assisted analytics</h3>
-          <p>Using AI tools to support exploration, development and explanations while keeping calculations grounded in code.</p>
-          <span class="skill-tag">Responsible AI use</span>
+
+          <h3>AI & AI-assisted analytics</h3>
+
+          <p>
+            Exploring AI concepts and using AI tools to
+            support data analysis, coding, problem-solving
+            and learning.
+          </p>
+
+          <span class="skill-tag">AI-powered learning</span>
+
         </article>
 
       </div>
 
       <p class="small-note">
-        Skill levels are intentionally not rated here. Project evidence and clear explanations matter more than self-assigned percentages.
+        My focus is on practical understanding and demonstrating
+        skills through projects rather than claiming expertise
+        without evidence.
       </p>
 
     </section>
+
 
     <!-- PROJECTS SECTION -->
     <section class="section section-soft" id="projects">
@@ -209,48 +337,56 @@
         <p class="eyebrow">03 / SELECTED WORK</p>
 
         <h2>
-          Projects that show<br>
+          Projects that show
           <span class="accent">how I think.</span>
         </h2>
 
         <p class="section-intro">
-          A selection of practical projects demonstrating my growing skills in business reporting, Python analysis and AI-powered analytics.
+          Practical projects where I apply data analysis,
+          cleaning and visualization techniques to explore
+          datasets and communicate information.
         </p>
 
         <div class="projects-grid">
 
-          <!-- EXCEL PROJECT -->
+
+          <!-- PROJECT 01: EXCEL DASHBOARD -->
           <article class="project-card">
 
             <div class="project-art excel-art">
-              <div class="mini-window">
-                <div class="mini-head">
-                  <b></b><b></b><b></b>
-                </div>
 
-                <div class="mini-chart">
-                  <i></i><i></i><i></i><i></i><i></i>
-                </div>
+              <img
+                src="assets/excel-dashboard.png"
+                alt="Interactive Excel Sales Dashboard showing KPIs, customer buying preferences, product popularity, weekly trends and slicers"
+                loading="lazy"
+                style="width:100%;height:100%;object-fit:contain;"
+              >
 
-                <div class="mini-lines">
-                  <i></i><i></i><i></i>
-                </div>
-              </div>
+              <span class="art-label">EXCEL / SALES DASHBOARD</span>
 
-              <span class="art-label">EXCEL / DASHBOARD</span>
             </div>
 
             <div class="project-body">
 
               <div class="project-meta">
+
                 <span>01 — BUSINESS REPORTING</span>
-                <span class="status status-done">Built</span>
+
+                <span class="status status-done">Completed</span>
+
               </div>
 
               <h3>Interactive Sales Dashboard</h3>
 
               <p>
-                An Excel dashboard using PivotTables, PivotCharts and slicers to explore sales patterns across products and customer segments.
+                An interactive Excel dashboard designed to
+                explore customer purchasing behaviour, product
+                popularity, order trends and customer satisfaction.
+              </p>
+
+              <p style="margin-top:10px;">
+                Includes KPI cards, PivotCharts, PivotTables
+                and interactive slicers for order mode and gender.
               </p>
 
               <div class="tags">
@@ -258,146 +394,210 @@
                 <span>PivotTables</span>
                 <span>PivotCharts</span>
                 <span>Slicers</span>
+                <span>Data Visualization</span>
               </div>
 
               <div class="project-links">
-                <span class="text-link muted">Repository coming soon</span>
-                <a href="#contact" class="text-link">Ask me about it</a>
+
+                <span class="text-link muted">
+                  GitHub repository coming soon
+                </span>
+
+                <a href="#contact" class="text-link">
+                  Discuss project ↗
+                </a>
+
               </div>
 
             </div>
+
           </article>
 
-          <!-- PYTHON PROJECT -->
+
+          <!-- PROJECT 02: PYTHON REAL ESTATE EDA -->
           <article class="project-card">
 
             <div class="project-art python-art">
 
-              <div class="code-window">
-                <div class="code-line purple">import pandas as pd</div>
-                <div class="code-line">df = pd.read_csv(...)</div>
-                <div class="code-line green">df.drop_duplicates()</div>
-                <div class="code-line">df.describe()</div>
-                <div class="code-output">DataFrame · analysis</div>
-              </div>
+              <img
+                src="assets/python-real-estate-eda.png"
+                alt="Python Pandas real estate data cleaning and exploratory analysis code in Visual Studio Code"
+                loading="lazy"
+                style="width:100%;height:100%;object-fit:contain;"
+              >
 
-              <span class="art-label">PYTHON / EDA</span>
+              <span class="art-label">PYTHON / REAL ESTATE EDA</span>
+
             </div>
 
             <div class="project-body">
 
               <div class="project-meta">
-                <span>02 — EXPLORATORY ANALYSIS</span>
-                <span class="status status-done">Built</span>
+
+                <span>02 — EXPLORATORY DATA ANALYSIS</span>
+
+                <span class="status status-done">Completed</span>
+
               </div>
 
-              <h3>Python Exploratory Data Analysis</h3>
+              <h3>Real Estate Data Cleaning & EDA</h3>
 
               <p>
-                A practical workflow covering dataset inspection, cleaning, duplicate handling and descriptive statistical analysis with Pandas.
+                A Python project focused on preparing and
+                exploring real-estate data using Pandas.
+              </p>
+
+              <p style="margin-top:10px;">
+                Includes dataset inspection, column-name
+                standardization, duplicate removal, numeric
+                conversion and categorical data cleaning.
               </p>
 
               <div class="tags">
                 <span>Python</span>
                 <span>Pandas</span>
-                <span>Data cleaning</span>
+                <span>CSV</span>
+                <span>Data Cleaning</span>
                 <span>EDA</span>
               </div>
 
               <div class="project-links">
-                <span class="text-link muted">Repository coming soon</span>
-                <a href="#contact" class="text-link">Ask me about it</a>
+
+                <span class="text-link muted">
+                  GitHub repository coming soon
+                </span>
+
+                <a href="#contact" class="text-link">
+                  Discuss project ↗
+                </a>
+
               </div>
 
             </div>
+
           </article>
 
-          <!-- AI ANALYST PROJECT -->
-          <article class="project-card">
-
-            <div class="project-art ai-art">
-
-              <div class="ai-orb">✳</div>
-
-              <div class="ai-panel">
-                <span>DATA QUESTION</span>
-                <b>What changed?</b>
-                <div class="ai-spark"></div>
-                <span>ANALYSIS → INSIGHT</span>
-              </div>
-
-              <span class="art-label">PYTHON / LOCAL AI</span>
-            </div>
-
-            <div class="project-body">
-
-              <div class="project-meta">
-                <span>03 — ANALYTICS APPLICATION</span>
-                <span class="status status-progress">In progress</span>
-              </div>
-
-              <h3>Local AI Data Analyst Agent</h3>
-
-              <p>
-                A local-first analytics application in development, designed to combine Python-based data analysis with natural-language questions and AI-assisted explanations.
-              </p>
-
-              <div class="tags">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>Ollama</span>
-                <span>AI</span>
-              </div>
-
-              <div class="project-links">
-                <span class="text-link muted">Repository coming soon</span>
-                <span class="text-link muted">Work in progress</span>
-              </div>
-
-            </div>
-          </article>
 
         </div>
+
       </div>
+
     </section>
 
-    <!-- BACKGROUND SECTION -->
+
+    <!-- LEARNING AND EXPERIENCE -->
     <section class="section container" id="journey">
 
-      <p class="eyebrow">04 / BACKGROUND</p>
-      <h2>Learning by building.</h2>
+      <p class="eyebrow">04 / MY JOURNEY</p>
+
+      <h2>
+        Learning, building
+        <span class="accent">& growing.</span>
+      </h2>
+
+      <p class="section-intro">
+        My education, professional experience and ongoing
+        development in Data Analytics.
+      </p>
 
       <div class="timeline">
 
+
+        <!-- EDUCATION -->
         <div class="timeline-item">
+
           <span class="timeline-date">EDUCATION</span>
+
           <div>
+
             <h3>Bachelor of Computer Applications</h3>
-            <p>Indira Gandhi National Open University (IGNOU)</p>
-          </div>
-        </div>
 
-        <div class="timeline-item">
-          <span class="timeline-date">PROFESSIONAL EXPERIENCE</span>
-          <div>
-            <h3>Data Entry Operator</h3>
-            <p>Dr. Ambedkar International Centre · July 2023 – Present</p>
-            <p class="timeline-detail">
-              Experience in data entry and office operations, building a foundation in accuracy, structured information handling and reporting workflows.
+            <p>
+              Indira Gandhi National Open University (IGNOU)
             </p>
+
           </div>
+
         </div>
 
+
+        <!-- PROFESSIONAL EXPERIENCE -->
         <div class="timeline-item">
-          <span class="timeline-date">CURRENT FOCUS</span>
+
+          <span class="timeline-date">JULY 2023 — PRESENT</span>
+
           <div>
-            <h3>Transitioning into Data Analytics</h3>
-            <p>Developing practical capability through Excel, Python, SQL and portfolio projects.</p>
+
+            <h3>Data Entry Operator</h3>
+
+            <p>
+              Dr. Ambedkar International Centre
+            </p>
+
+            <p class="timeline-detail">
+              Professional experience in data entry and
+              office operations, developing attention to
+              detail, accuracy and structured information
+              handling.
+            </p>
+
           </div>
+
         </div>
+
+
+        <!-- CODEWITHHARRY COURSE -->
+        <div class="timeline-item">
+
+          <span class="timeline-date">STRUCTURED LEARNING</span>
+
+          <div>
+
+            <h3>
+              Ultimate Job-Ready AI-Powered Data Analytics Course
+            </h3>
+
+            <p>
+              CodeWithHarry
+            </p>
+
+            <p class="timeline-detail">
+              Learning across Excel, Python, SQL, Power BI,
+              Git and GitHub, along with AI concepts and
+              practical AI-assisted approaches to data analytics.
+              Using tools including ChatGPT, Claude and Gemini
+              as part of my learning and development workflow.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- CURRENT FOCUS -->
+        <div class="timeline-item">
+
+          <span class="timeline-date">CURRENT FOCUS</span>
+
+          <div>
+
+            <h3>Developing as a Data Analyst</h3>
+
+            <p>
+              Building practical projects and strengthening
+              my knowledge of Python, SQL, Excel, Power BI
+              and AI-assisted analytics.
+            </p>
+
+          </div>
+
+        </div>
+
 
       </div>
+
     </section>
+
 
     <!-- CONTACT SECTION -->
     <section class="contact-section" id="contact">
@@ -405,48 +605,74 @@
       <div class="container contact-inner">
 
         <div>
-          <p class="eyebrow">05 / CONTACT</p>
-          <h2>Have a data question<br>or an opportunity?</h2>
+
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+
+          <h2>
+            Let's connect<br>
+            and create something meaningful.
+          </h2>
+
           <p>
-            I'm open to connecting with people working in analytics and exploring entry-level opportunities.
+            Interested in discussing data, analytics projects
+            or entry-level opportunities? Feel free to reach out.
           </p>
+
         </div>
+
 
         <div class="contact-links">
 
           <a href="mailto:traj10700@gmail.com">
-            traj10700@gmail.com <span>↗</span>
+            Email me <span>↗</span>
           </a>
 
-          <a data-link="linkedin" href="#" target="_blank" rel="noreferrer">
+          <a href="tel:+917703924939">
+            +91 77039 24939 <span>↗</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/divyansh-tripathi-796808267"
+            target="_blank"
+            rel="noopener noreferrer">
             LinkedIn <span>↗</span>
           </a>
 
-          <a data-link="github" href="#" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/Divyansh-sketch"
+            target="_blank"
+            rel="noopener noreferrer">
             GitHub <span>↗</span>
           </a>
 
         </div>
 
       </div>
+
     </section>
 
   </main>
+
 
   <!-- FOOTER -->
   <footer class="footer">
 
     <div class="container">
 
-      <span>© <span id="year"></span> Divyansh Tripathi</span>
+      <span>
+        © <span id="year"></span> Divyansh Tripathi
+      </span>
 
-      <span>Built with curiosity and a little bit of code.</span>
+      <span>
+        Built with curiosity and a passion for data.
+      </span>
 
       <a href="#home">Back to top ↑</a>
 
     </div>
 
   </footer>
+
 
   <script src="script.js"></script>
 
