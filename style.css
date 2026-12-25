@@ -1,4 +1,8 @@
+/* =========================================
+   PORTFOLIO POLISH — ANIMATIONS & INTERACTIONS
+========================================= */
 
+/* Scroll reveal */
 .js-ready .reveal {
   opacity: 0;
   transform: translateY(28px);
@@ -13,30 +17,7 @@
   transform: translateY(0);
 }
 
-/* Hero entrance */
-.hero-copy > * {
-  animation: heroRise 0.75s both;
-}
-
-.hero-copy > *:nth-child(2) {
-  animation-delay: 100ms;
-}
-
-.hero-copy > *:nth-child(3) {
-  animation-delay: 200ms;
-}
-
-.hero-copy > *:nth-child(4) {
-  animation-delay: 300ms;
-}
-
-.hero-visual {
-  animation:
-    heroRise 1s both,
-    float 6s ease-in-out 1s infinite;
-}
-
-/* More refined project image interaction */
+/* Refined project image interaction */
 .project-art img {
   display: block;
   transition: transform 0.65s cubic-bezier(.2,.7,.2,1);
@@ -101,35 +82,11 @@ html {
   scrollbar-width: thin;
 }
 
-@keyframes heroRise {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Prevent unwanted movement on smaller screens */
-@media (max-width: 800px) {
-  .hero-visual {
-    animation: heroRise 1s both;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .js-ready .reveal {
     opacity: 1;
     transform: none;
     transition: none;
-  }
-
-  .hero-copy > *,
-  .hero-visual {
-    animation: none !important;
   }
 
   .project-art img {
